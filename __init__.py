@@ -1,1 +1,0 @@
-"""Week 1 personal expense tracker package."""
