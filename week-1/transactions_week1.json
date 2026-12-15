@@ -1,0 +1,26 @@
+[
+  {
+    "type": "INCOME",
+    "amount": 2500.0,
+    "category": "Salary",
+    "date": "2026-12-01"
+  },
+  {
+    "type": "EXPENSE",
+    "amount": 85.5,
+    "category": "Groceries",
+    "date": "2026-12-02"
+  },
+  {
+    "type": "EXPENSE",
+    "amount": 10000.0,
+    "category": "food",
+    "date": "2026-12-13"
+  },
+  {
+    "type": "INCOME",
+    "amount": 1000.0,
+    "category": "salary",
+    "date": "2026-12-15"
+  }
+]
